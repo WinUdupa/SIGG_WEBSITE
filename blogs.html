@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Member Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Member Blog</h1>
+    <p id="blogsStatus" class="status"></p>
+
+    <a href="index.html" class="btn secondary" style="margin-bottom: 12px;">← Back to Home</a>
+
+    <!-- Blog Editor -->
+    <div class="card" style="margin-top: 12px;">
+      <h3 id="editorTitleHeading">Write a New Blog</h3>
+      <form id="blogForm">
+        <div>
+          <label for="blogTitle">Title</label>
+          <input type="text" id="blogTitle" required />
+        </div>
+
+        <div>
+          <label for="blogContent">Content (Markdown supported)</label>
+          <textarea
+            id="blogContent"
+            rows="8"
+            placeholder="Write your article here. You can use basic Markdown (**bold**, *italic*, lists, etc.)"
+            required
+          ></textarea>
+        </div>
+
+        <div style="display:flex; gap:8px; margin-top:8px;">
+          <button type="submit" class="btn" id="saveBlogBtn">Publish / Update</button>
+          <button type="button" class="btn secondary" id="cancelEditBtn" style="display:none;">
+            Cancel Edit
+          </button>
+        </div>
+
+        <p style="font-size:0.8rem; color:#6b7280; margin-top:6px;">
+          Note: Blogs from members will be <strong>pending</strong> until approved by admin (SIG001).
+        </p>
+      </form>
+    </div>
+
+    <!-- Blogs List -->
+    <h2 style="margin-top: 24px;">Blogs</h2>
+    <div id="blogsList"></div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+  <script src="firebase-init.js"></script>
+  <script src="blogs.js"></script>
+</body>
+</html>

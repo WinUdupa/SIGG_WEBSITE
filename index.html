@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Club Portal Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Club Portal</h1>
+
+    <h2>Welcome, <span id="welcomeName">User</span></h2>
+    <p id="welcomeEmail" style="color:#6b7280;font-size:0.9rem;"></p>
+
+    <button id="logoutBtn" class="btn secondary">Logout</button>
+
+    <p style="margin-top:16px;">Select a feature to continue:</p>
+    <div class="button-row">
+      <a class="btn" href="projects.html">Project Submission Portal</a>
+      <a class="btn secondary" href="dashboard.html">Member Dashboard</a>
+      <a class="btn" href="events.html">Events</a>
+      <a class="btn secondary" href="blogs.html">Member Blog</a>
+      <div class="button-row">
+  
+    </div>
+  </div>
+
+  <!-- Firebase Scripts -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+  <script src="firebase-init.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

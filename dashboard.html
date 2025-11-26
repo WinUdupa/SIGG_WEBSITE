@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Member Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Member Dashboard</h1>
+    <p id="dashboardStatus" class="status"></p>
+
+    <a href="index.html" class="btn secondary" style="margin-bottom: 12px;">← Back to Home</a>
+
+    <!-- Profile Card -->
+    <div class="card">
+      <h3>Profile</h3>
+      <p><strong>Name:</strong> <span id="memberName">—</span></p>
+      <p><strong>Member ID:</strong> <span id="memberIdLabel">—</span></p>
+      <p><strong>Email:</strong> <span id="memberEmail">—</span></p>
+      <p><strong>Role:</strong> <span id="memberRole">—</span></p>
+    </div>
+
+    <!-- Contributions -->
+    <div class="card">
+      <h3>Contributions</h3>
+      <ul id="contributionsList"></ul>
+    </div>
+
+    <!-- Projects uploaded by this member -->
+    <div class="card">
+      <h3>My Projects</h3>
+      <div id="projectsList"></div>
+    </div>
+    <div class="card">
+        <h3>Registered Events</h3>
+        <div id="registeredEventsList"></div>
+    </div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+  <!-- Your Firebase init (db already set up here) -->
+  <script src="firebase-init.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

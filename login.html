@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Club Portal Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Club Portal Login</h1>
+    <p>Enter your Member ID and password.</p>
+
+    <form id="loginForm">
+      <div>
+        <label for="memberId">Member ID</label>
+        <input type="text" id="memberId" placeholder="e.g., SIG1234" required />
+      </div>
+
+      <div>
+        <label for="memberPassword">Password</label>
+        <input type="password" id="memberPassword" required />
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <div id="loginStatus" class="status"></div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+  <script src="firebase-init.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
